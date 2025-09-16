@@ -1,0 +1,30 @@
+body {
+    background-color: rgb(255, 146, 12);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    background-color: rgb(255, 193, 47);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+h2 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: rgb(255, 89, 63);
+}
+
+a {
+    color: rgb(239, 255, 67);
+}
+
+.more-info {
+    background-color: rgb(192, 38, 0);
+}
+
+#home {
+    background-color: rgb(139, 21, 0);
+}
+
+#source {
+    background-color: rgb(187, 56, 0);
+}
